@@ -1,0 +1,8 @@
+Expense Report
+====================
+02-01-2026 | shopping | ₹2000.0 | shoes
+10-11-2025 | travelling | ₹5600.0 | airoplane ticket
+2025-01-12 | Teavelling | ₹5000.0 | Ship
+2025-04-25 | Mobile | ₹56001.0 | I phone
+====================
+Total Expense: ₹68601.0
